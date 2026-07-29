@@ -1,0 +1,927 @@
+[
+  {
+    "title": "Geradores",
+    "items": [
+      {
+        "title": "Gerador de CPF",
+        "href": "gerador-cpf",
+        "description": "Gere CPFs válidos para testes e desenvolvimento"
+      },
+      {
+        "title": "Gerador de Pessoas",
+        "href": "gerador-pessoa",
+        "description": "Gere nome, CPF, RG, endereço, telefone e email fictícios em um único resultado, para testes de software e formulários."
+      },
+      {
+        "title": "Gerador de CNPJ",
+        "href": "gerador-cnpj",
+        "description": "Gere CNPJs válidos e aleatórios para simulações e testes."
+      },
+      {
+        "title": "Gerador de Inscrição Estadual",
+        "href": "gerador-inscricao-estadual",
+        "description": "Gere números de Inscrição Estadual válidos para os 27 estados brasileiros, seguindo o algoritmo oficial de cada UF."
+      },
+      {
+        "title": "Gerador de RG",
+        "href": "gerador-rg",
+        "description": "Gere números de RG válidos por estado brasileiro para testes e desenvolvimento."
+      },
+      {
+        "title": "Gerador de CNH",
+        "href": "gerador-cnh",
+        "description": "Gere números de CNH válidos com categorias para testes e desenvolvimento de sistemas."
+      },
+      {
+        "title": "Gerador de CEP",
+        "href": "gerador-cep",
+        "description": "Gere códigos postais (CEP) válidos por estado brasileiro para testes e desenvolvimento."
+      },
+      {
+        "title": "Gerador de Endereço Brasileiro",
+        "href": "gerador-endereco",
+        "description": "Gere um endereço fictício completo: rua, número, bairro, cidade, UF e CEP, para testes de software e formulários."
+      },
+      {
+        "title": "Gerador de Tokens Aleatórios",
+        "href": "gerador-token",
+        "description": "Gere tokens seguros e aleatórios para APIs, autenticação e identificação única."
+      },
+      {
+        "title": "Gerador de Nomes Aleatórios",
+        "href": "gerador-nomes",
+        "description": "Gere nomes brasileiros aleatórios para testes, personagens e desenvolvimento."
+      },
+      {
+        "title": "Gerador de Nome Fantasia",
+        "href": "gerador-nome-fantasia",
+        "description": "Gere sugestões de nome fantasia para sua empresa por segmento de atuação, com ou sem palavra-chave própria."
+      },
+      {
+        "title": "Gerador de Emails Temporários",
+        "href": "gerador-email",
+        "description": "Gere endereços de email temporários e convencionais para testes e desenvolvimento."
+      },
+      {
+        "title": "Gerador de Username",
+        "href": "gerador-usuario",
+        "description": "Gere nomes de usuário únicos e criativos para contas, jogos e aplicações."
+      },
+      {
+        "title": "Gerador de Frases Aleatórias",
+        "href": "gerador-frases",
+        "description": "Gere frases inspiradoras, motivacionais e reflexivas para posts, conteúdo e inspiração."
+      },
+      {
+        "title": "Gerador de Números Aleatórios",
+        "href": "gerador-numeros",
+        "description": "Gere números aleatórios personalizados para sorteios, jogos, estatística e testes."
+      },
+      {
+        "title": "Gerador de UUID",
+        "href": "gerador-uuid",
+        "description": "Gere identificadores únicos universais (UUIDs) para chaves, IDs de banco de dados e tokens de forma segura."
+      },
+      {
+        "title": "Gerador de Hash",
+        "href": "gerador-hash",
+        "description": "Gere hashes criptográficos (MD5, SHA-256, etc.) a partir de qualquer texto."
+      },
+      {
+        "title": "Gerador de QR Code",
+        "href": "gerador-qrcode",
+        "description": "Crie códigos QR a partir de textos, URLs ou qualquer informação."
+      },
+      {
+        "title": "Gerador de Senha",
+        "href": "gerador-senha",
+        "description": "Crie senhas fortes e seguras com configurações personalizadas (tamanho, caracteres)."
+      },
+      {
+        "title": "Gerador de Lorem Ipsum",
+        "href": "gerador-lorem",
+        "description": "Gere texto Lorem Ipsum para usar como placeholder em designs e layouts."
+      },
+      {
+        "title": "Gerador de Código de Barras",
+        "href": "gerador-codigo-barras",
+        "description": "Gere códigos de barras em diversos formatos (EAN-13, Code 128, UPC) para produtos e etiquetas."
+      },
+      {
+        "title": "Gerador de Cartão de Crédito",
+        "href": "gerador-cartao",
+        "description": "Gere números de cartão de crédito válidos para testes e desenvolvimento de sistemas."
+      },
+      {
+        "title": "Cartões de Teste para Gateways de Pagamento",
+        "href": "cartoes-de-teste-pagamento",
+        "description": "Números oficiais de cartão de teste do Stripe, Mercado Pago e PayPal para simular pagamentos em sandbox."
+      },
+      {
+        "title": "Gerador de Comprovante Bancário",
+        "href": "gerador-comprovante",
+        "description": "Crie comprovantes fictícios de Pix, transferência e pagamento para testes, mockups e apresentações."
+      },
+      {
+        "title": "Gerador de Conta Bancária",
+        "href": "gerador-conta-bancaria",
+        "description": "Gere dados fictícios de conta bancária (banco, agência, conta e dígito verificador) para testes de software."
+      },
+      {
+        "title": "Gerador de Placa de Veículo",
+        "href": "gerador-placa",
+        "description": "Gere placas fictícias no padrão Mercosul ou no padrão antigo, para testes de software e sistemas."
+      },
+      {
+        "title": "Gerador de Assinatura de Email",
+        "href": "gerador-assinatura-email",
+        "description": "Crie assinaturas profissionais para emails com diferentes templates e estilos personalizáveis."
+      },
+      {
+        "title": "Sorteador Online",
+        "href": "sorteador-online",
+        "description": "Sorteie números aleatórios com animação para rifas, jogos e sorteios. Interface visual e emocionante."
+      },
+      {
+        "title": "Gerador de Boleto",
+        "href": "gerador-boleto",
+        "description": "Gere boletos bancários e linhas digitáveis para testes. Ferramenta para desenvolvimento de sistemas de pagamento."
+      },
+      {
+        "title": "Gerador de Contrato",
+        "href": "gerador-contrato",
+        "description": "Crie contratos profissionais online. Modelos de prestação de serviços, locação, compra e venda. Personalize e baixe grátis."
+      },
+      {
+        "title": "Gerador de Currículo",
+        "href": "gerador-curriculo",
+        "description": "Crie seu currículo profissional online grátis. Adicione experiências, formação e habilidades. Baixe instantaneamente."
+      },
+      {
+        "title": "Gerador de Recibo",
+        "href": "gerador-recibo",
+        "description": "Crie recibos de pagamento profissionais online. Valor por extenso automático. Gere, copie ou baixe grátis."
+      },
+      {
+        "title": "Gerador de Holerite",
+        "href": "gerador-holerite",
+        "description": "Gere um holerite/contracheque com cálculo automático de INSS, IRRF e salário líquido. Copie ou baixe em TXT/PDF."
+      },
+      {
+        "title": "Gerador de Declaração",
+        "href": "gerador-declaracao",
+        "description": "Crie declarações profissionais online. Modelos de residência, trabalho, renda e mais. Baixe em PDF ou TXT grátis."
+      },
+      {
+        "title": "Gerador de Personagens para Colorir",
+        "href": "gerador-personagens-colorir",
+        "description": "Crie e colora personagens fofos online. Baixe em PDF para imprimir. Atividade educativa e divertida para crianças."
+      },
+      {
+        "title": "Gerador de Gradiente CSS",
+        "href": "gerador-gradiente-css",
+        "description": "Crie gradientes (degradês) CSS lineares e radiais com facilidade. Preview em tempo real e cópia do código pronta."
+      },
+      {
+        "title": "Gerador de Link do WhatsApp",
+        "href": "gerador-link-whatsapp",
+        "description": "Crie links diretos para o seu WhatsApp com mensagem pronta. Ideal para vendas e atendimento."
+      },
+      {
+        "title": "Gerador de Meta Tags SEO",
+        "href": "gerador-meta-tags",
+        "description": "Crie Meta Tags otimizadas para o Google, Facebook (Open Graph) e Twitter (Cards)."
+      },
+      {
+        "title": "Gerador de Política de Privacidade",
+        "href": "gerador-politica-privacidade",
+        "description": "Gere automaticamente a Política de Privacidade do seu site de acordo com a LGPD."
+      },
+      {
+        "title": "Gerador de Pix",
+        "href": "gerador-pix",
+        "description": "Gere o QR Code Pix e o código Copia e Cola para receber pagamentos. Padrão oficial do Banco Central."
+      },
+      {
+        "title": "Gerador de Nick para Jogos",
+        "href": "gerador-nick",
+        "description": "Crie nicks estilosos com símbolos, fontes unicode e leetspeak para Free Fire, Fortnite e outros jogos."
+      }
+    ]
+  },
+  {
+    "title": "Validadores",
+    "items": [
+      {
+        "title": "Validador de CPF",
+        "href": "validador-cpf",
+        "description": "Verifique se um número de CPF é matematicamente válido (dígitos verificadores)."
+      },
+      {
+        "title": "Validador de CNPJ",
+        "href": "validador-cnpj",
+        "description": "Verifique se um número de CNPJ é matematicamente válido (dígitos verificadores)."
+      },
+      {
+        "title": "Validador de Email",
+        "href": "validador-email",
+        "description": "Verifique a formatação e a sintaxe de um endereço de e-mail (seguindo o padrão RFC)."
+      },
+      {
+        "title": "Validador de URL",
+        "href": "validador-url",
+        "description": "Valide URLs e verifique sua estrutura, protocolo, domínio e formato."
+      },
+      {
+        "title": "Validador de CEP",
+        "href": "validador-cep",
+        "description": "Valide CEPs brasileiros e consulte informações completas de endereços."
+      },
+      {
+        "title": "Validador de Telefone",
+        "href": "validador-telefone",
+        "description": "Valide números de telefone brasileiros (celular e fixo) com formatação automática."
+      },
+      {
+        "title": "Validador de Cartão de Crédito",
+        "href": "validador-cartao",
+        "description": "Valide números de cartão de crédito usando algoritmo de Luhn e detecte a bandeira automaticamente."
+      },
+      {
+        "title": "Validador de IP",
+        "href": "validador-ip",
+        "description": "Valide endereços IPv4 e IPv6, identifique o tipo e obtenha informações detalhadas sobre IPs."
+      },
+      {
+        "title": "Validador de JSON",
+        "href": "validador-json",
+        "description": "Valide, formate e analise estruturas JSON. Identifica erros de sintaxe e fornece informações detalhadas."
+      },
+      {
+        "title": "Validador de XML",
+        "href": "validador-xml",
+        "description": "Valide documentos XML, verifique sintaxe e estrutura. Detecta erros com localização precisa."
+      },
+      {
+        "title": "Validador de Regex",
+        "href": "validador-regex",
+        "description": "Teste e valide expressões regulares com texto real. Suporte a flags, grupos e exemplos práticos."
+      },
+      {
+        "title": "Validador de Senha Forte",
+        "href": "validador-senha",
+        "description": "Analise a força e segurança de senhas com critérios rigorosos. Inclui gerador de senhas fortes e sugestões de melhoria."
+      },
+      {
+        "title": "Validador de Datas",
+        "href": "validador-datas",
+        "description": "Valide datas em múltiplos formatos, verifique anos bissextos e obtenha informações detalhadas como dia da semana e idade."
+      },
+      {
+        "title": "Validador de Número Primo",
+        "href": "validador-primo",
+        "description": "Verifique se números são primos e obtenha análise matemática completa com fatoração prima, divisores e propriedades."
+      },
+      {
+        "title": "Validador de Placa de Veículo",
+        "href": "validador-placa",
+        "description": "Valide placas de veículos brasileiros nos formatos antigo e Mercosul. Identifique tipo de veículo, estado e categoria."
+      },
+      {
+        "title": "Validador de RENAVAM",
+        "href": "validador-renavam",
+        "description": "Verifique a validade de um número de RENAVAM (Registro Nacional de Veículos Automotores) instantaneamente."
+      },
+      {
+        "title": "Validador de Conta Bancária",
+        "href": "validador-conta-bancaria",
+        "description": "Valide dados de conta bancária, agência e dígito verificador. Ferramenta para verificar dados antes de transferências."
+      },
+      {
+        "title": "Validador de PIS/PASEP",
+        "href": "validador-pis-pasep",
+        "description": "Verifique a validade de números de PIS, PASEP ou NIT usando o algoritmo oficial de módulo 11."
+      },
+      {
+        "title": "Validador de Título de Eleitor",
+        "href": "validador-titulo-eleitor",
+        "description": "Verifique a validade de um número de Título de Eleitor e identifique o estado de emissão instantaneamente."
+      },
+      {
+        "title": "Validador de IBAN",
+        "href": "validador-iban",
+        "description": "Valide números IBAN de contas bancárias internacionais. Verificação instantânea com suporte a mais de 70 países."
+      },
+      {
+        "title": "Validador de CNS (Cartão SUS)",
+        "href": "validador-cns",
+        "description": "Valide números do Cartão Nacional de Saúde (CNS/SUS). Identifica tipo definitivo ou provisório instantaneamente."
+      }
+    ]
+  },
+  {
+    "title": "Contadores",
+    "items": [
+      {
+        "title": "Contador de Palavras",
+        "href": "contador-palavras",
+        "description": "Conte palavras, caracteres, parágrafos e calcule tempo de leitura."
+      },
+      {
+        "title": "Contador de Dias",
+        "href": "contador-dias",
+        "description": "Contagem regressiva para eventos importantes. Crie contadores ilimitados com atualização em tempo real."
+      },
+      {
+        "title": "Contador de Caracteres",
+        "href": "contador-caracteres",
+        "description": "Conte caracteres em tempo real e veja se seu texto cabe nos limites de Twitter/X, Instagram, meta description e outros formatos."
+      },
+      {
+        "title": "Contador de Linhas de Texto",
+        "href": "contador-linhas",
+        "description": "Conte linhas de um texto, identifique linhas em branco e duplicadas, e limpe listas rapidamente."
+      }
+    ]
+  },
+  {
+    "title": "Conversores",
+    "items": [
+      {
+        "title": "Conversor de Data e Timestamp",
+        "href": "conversor-data",
+        "description": "Converta entre formatos de data, UTC e Timestamps (Epoch)."
+      },
+      {
+        "title": "Conversor de Cores",
+        "href": "conversor-cores",
+        "description": "Converta cores entre os formatos HEX, RGB, RGBA, HSL, e HSB."
+      },
+      {
+        "title": "Conversor de Moedas",
+        "href": "conversor-moedas",
+        "description": "Converta entre Real, Dólar, Euro e outras moedas com taxas atualizadas em tempo real."
+      },
+      {
+        "title": "Conversor de Temperatura",
+        "href": "conversor-temperatura",
+        "description": "Converta temperaturas instantaneamente entre Celsius, Fahrenheit e Kelvin com precisão."
+      },
+      {
+        "title": "Conversor de Base64",
+        "href": "conversor-base64",
+        "description": "Codifica e decodifica strings ou arquivos para o formato Base64."
+      },
+      {
+        "title": "Conversor de Texto",
+        "href": "conversor-texto",
+        "description": "Converta texto entre diferentes formatos: camelCase, snake_case, kebab-case e mais."
+      },
+      {
+        "title": "Conversor URL Encode/Decode",
+        "href": "conversor-url",
+        "description": "Codifique e decodifique URLs e textos para uso seguro em navegadores e aplicações web."
+      },
+      {
+        "title": "Conversor de Unidades",
+        "href": "conversor-unidades",
+        "description": "Converta entre diferentes unidades de medida: comprimento, peso, volume, temperatura, área e velocidade."
+      },
+      {
+        "title": "Conversor de Velocidade",
+        "href": "conversor-velocidade",
+        "description": "Converta velocidade entre km/h, mph, m/s, nós e Mach. Conversão instantânea e precisa."
+      },
+      {
+        "title": "Conversor de Fuso Horário",
+        "href": "conversor-fuso-horario",
+        "description": "Converta horários entre fusos diferentes e compare o mesmo instante em várias cidades do mundo ao mesmo tempo."
+      },
+      {
+        "title": "Conversor de Tamanho de Arquivo",
+        "href": "conversor-tamanho-arquivo",
+        "description": "Converta entre bytes, KB, MB, GB, TB e unidades binárias (KiB, MiB, GiB). Conversão instantânea."
+      },
+      {
+        "title": "Gerador de Slug (URL Amigável)",
+        "href": "gerador-slug",
+        "description": "Converta textos e títulos em URLs amigáveis. Remove acentos, símbolos e espaços."
+      },
+      {
+        "title": "Removedor de Acentos",
+        "href": "removedor-acentos",
+        "description": "Remova acentos e caracteres especiais de qualquer texto instantaneamente. Útil para normalização."
+      },
+      {
+        "title": "Número por Extenso",
+        "href": "numero-por-extenso",
+        "description": "Converta qualquer número inteiro para a forma escrita por extenso, com a grafia correta."
+      },
+      {
+        "title": "Valor por Extenso",
+        "href": "valor-por-extenso",
+        "description": "Escreva valores em dinheiro por extenso (reais e centavos). Ideal para cheques, contratos e recibos."
+      },
+      {
+        "title": "Conversor Binário, Decimal e Hexadecimal",
+        "href": "conversor-binario-decimal-hexadecimal",
+        "description": "Converta números entre as bases binária, octal, decimal e hexadecimal instantaneamente, sem limite de dígitos."
+      },
+      {
+        "title": "Conversor de JSON para YAML",
+        "href": "conversor-json-yaml",
+        "description": "Converta JSON em YAML e vice-versa, direto no navegador, sem enviar seus dados para servidores."
+      },
+      {
+        "title": "Conversor de CSV para JSON",
+        "href": "conversor-csv-json",
+        "description": "Converta planilhas CSV em JSON e vice-versa, com suporte a vírgula ou ponto e vírgula como separador."
+      }
+    ]
+  },
+  {
+    "title": "Calculadoras",
+    "items": [
+      {
+        "title": "Calculadora de IMC",
+        "href": "calculadora-imc",
+        "description": "Calcule seu Índice de Massa Corporal e descubra se está no peso ideal."
+      },
+      {
+        "title": "Calculadora de Idade",
+        "href": "calculadora-idade",
+        "description": "Calcule sua idade exata em anos, meses, dias e veja quando será seu próximo aniversário."
+      },
+      {
+        "title": "Calculadora de Idade do Cachorro",
+        "href": "calculadora-idade-cachorro",
+        "description": "Descubra a idade do seu cachorro em anos humanos, considerando o porte da raça."
+      },
+      {
+        "title": "Calculadora de Juros Simples",
+        "href": "calculadora-juros-simples",
+        "description": "Calcule juros simples, rendimentos de investimentos e empréstimos com evolução detalhada."
+      },
+      {
+        "title": "Calculadora de Juros Compostos",
+        "href": "calculadora-juros-compostos",
+        "description": "Calcule juros compostos, investimentos com aportes mensais e veja a evolução do patrimônio ao longo do tempo."
+      },
+      {
+        "title": "Calculadora de Regra de Três",
+        "href": "calculadora-regra-de-tres",
+        "description": "Calcule proporções de forma rápida e simples. Encontre o valor de X em grandezas diretamente proporcionais."
+      },
+      {
+        "title": "Calculadora de Horas Trabalhadas",
+        "href": "calculadora-horas-trabalhadas",
+        "description": "Some e subtraia horas trabalhadas, horas extras e calcule banco de horas automaticamente descontando pausas."
+      },
+      {
+        "title": "Calculadora de Financiamento",
+        "href": "calculadora-financiamento",
+        "description": "Simule financiamentos de veículos e imóveis com sistemas Price e SAC. Compare parcelas, juros e escolha a melhor opção."
+      },
+      {
+        "title": "Calculadora Simples",
+        "href": "calculadora-simples",
+        "description": "Calculadora online completa com operações básicas e avançadas. Histórico de cálculos e interface intuitiva."
+      },
+      {
+        "title": "Calculadora Científica",
+        "href": "calculadora-cientifica",
+        "description": "Calculadora científica online com seno, cosseno, tangente, log, parênteses e memória. Grátis, com histórico."
+      },
+      {
+        "title": "Calculadora de Desconto",
+        "href": "calculadora-desconto",
+        "description": "Calcule descontos, promoções e economias de forma rápida e precisa. Suporte a desconto por porcentagem, valor fixo ou preço final."
+      },
+      {
+        "title": "Calculadora de Porcentagem",
+        "href": "calculadora-porcentagem",
+        "description": "Calcule porcentagem, aumento percentual, reducao percentual e proporcao entre valores de forma rapida."
+      },
+      {
+        "title": "Calculadora de Média",
+        "href": "calculadora-media",
+        "description": "Calcule média aritmética, ponderada, mediana, moda, desvio padrão e outras estatísticas básicas de conjuntos de dados."
+      },
+      {
+        "title": "Calculadora de Datas",
+        "href": "calculadora-datas",
+        "description": "Calcule diferenças entre datas, adicione ou subtraia períodos e descubra dias úteis, fins de semana e conversões de tempo."
+      },
+      {
+        "title": "Calculadora do Amor",
+        "href": "calculadora-do-amor",
+        "description": "Descubra a compatibilidade entre dois nomes com a Calculadora do Amor. Resultado divertido e instantâneo."
+      },
+      {
+        "title": "Calculadora de Período entre Datas",
+        "href": "calculadora-periodo-datas",
+        "description": "Calcule a diferença exata entre duas datas em anos, meses, dias, horas, minutos e segundos com contador dinâmico."
+      },
+      {
+        "title": "Calculadora de Área",
+        "href": "calculadora-area",
+        "description": "Calcule área e perímetro de formas geométricas: quadrado, retângulo, círculo, triângulo, trapézio e paralelogramo."
+      },
+      {
+        "title": "Calculadora de Ascendente",
+        "href": "calculadora-ascendente",
+        "description": "Descubra seu signo ascendente a partir da data e hora de nascimento, com explicação sobre as características de cada ascendente."
+      },
+      {
+        "title": "Calculadora de Numerologia do Nome",
+        "href": "calculadora-numerologia",
+        "description": "Descubra os números de Motivação, Impressão e Destino do seu nome, além do seu Ano Pessoal na numerologia pitagórica."
+      },
+      {
+        "title": "Calculadora de Volume",
+        "href": "calculadora-volume",
+        "description": "Calcule volume e área total de sólidos geométricos: cubo, paralelepípedo, cilindro, esfera, cone e pirâmide."
+      },
+      {
+        "title": "Calculadora de Salário Líquido",
+        "href": "calculadora-salario-liquido",
+        "description": "Calcule seu salário líquido com INSS, IRRF, dependentes, benefícios e descontos extras em uma visualização simples e direta."
+      },
+      {
+        "title": "Calculadora de Salário Líquido PJ / Pró-labore",
+        "href": "calculadora-salario-liquido-pj",
+        "description": "Calcule o pró-labore líquido do sócio com INSS (11% ou 20%) e IRRF conforme o regime tributário da empresa."
+      },
+      {
+        "title": "Calculadora de Consumo de Combustível",
+        "href": "calculadora-consumo-combustivel",
+        "description": "Calcule o consumo do seu veículo em km/L, custo por km e gasto em viagens. Suporta gasolina, etanol, diesel e GNV."
+      },
+      {
+        "title": "Calculadora de Churrasco",
+        "href": "calculadora-churrasco",
+        "description": "Calcule a quantidade ideal de carnes, bebidas e acompanhamentos para seu churrasco. Evite desperdício e garanta que nada falte."
+      },
+      {
+        "title": "Calculadora de Gorjeta",
+        "href": "calculadora-gorjeta",
+        "description": "Calcule gorjeta de restaurante, bar e delivery. Divida a conta entre amigos de forma justa com percentuais de 5%, 10%, 15%, 20% ou personalizado."
+      },
+      {
+        "title": "Calculadora de 13º Salário",
+        "href": "calculadora-13-salario",
+        "description": "Calcule quanto você vai receber de 13º salário (décimo terceiro). Cálculo automático com descontos de INSS e IRRF, valor líquido e divisão em parcelas."
+      },
+      {
+        "title": "Calculadora de Rescisão Trabalhista",
+        "href": "calculadora-rescisao",
+        "description": "Calcule verbas rescisórias conforme CLT: saldo salário, aviso prévio, férias, 13º, FGTS e multa. Simples e preciso."
+      },
+      {
+        "title": "Calculadora de FGTS e Rescisão",
+        "href": "calculadora-fgts",
+        "description": "Calcule a multa do FGTS na rescisão (40%, 20% ou sem multa) e simule o saque-aniversário com a tabela oficial de faixas."
+      },
+      {
+        "title": "Calculadora de Férias",
+        "href": "calculadora-ferias",
+        "description": "Calcule o valor das suas férias com adicional de 1/3 e descontos de INSS e IRRF. Simule férias completas, fracionadas e abono pecuniário."
+      },
+      {
+        "title": "Calculadora de Calorias",
+        "href": "calculadora-calorias",
+        "description": "Calcule suas necessidades calóricas diárias para emagrecer, ganhar peso ou manter. Baseado na fórmula de Harris-Benedict com TMB."
+      },
+      {
+        "title": "Calculadora Gasolina vs Etanol",
+        "href": "calculadora-gasolina-etanol",
+        "description": "Descubra qual combustível vale mais a pena: gasolina ou etanol. Cálculo baseado na regra dos 70% com economia por tanque."
+      },
+      {
+        "title": "Calculadora de Horas Extras",
+        "href": "calculadora-horas-extras",
+        "description": "Calcule o valor das suas horas extras com adicional de 50% e 100%. Inclui adicional noturno e diferentes sistemas de cálculo."
+      },
+      {
+        "title": "Calculadora de Adicional Noturno",
+        "href": "calculadora-adicional-noturno",
+        "description": "Calcule o valor do adicional noturno CLT (22h às 5h) com hora noturna reduzida de 52min30s e percentual configurável."
+      },
+      {
+        "title": "Calculadora de Empréstimo",
+        "href": "calculadora-emprestimo",
+        "description": "Simule empréstimos com Tabela Price ou SAC. Veja valor das parcelas, total de juros e compare os sistemas de amortização."
+      },
+      {
+        "title": "Calculadora de Empréstimo Consignado",
+        "href": "calculadora-emprestimo-consignado",
+        "description": "Calcule sua margem consignável de 35% e simule o valor máximo de empréstimo consignado dentro do limite legal."
+      },
+      {
+        "title": "Calculadora de INSS",
+        "href": "calculadora-inss",
+        "description": "Calcule o desconto do INSS 2026 no seu salário, faixa a faixa, para empregado CLT ou autônomo/contribuinte individual."
+      },
+      {
+        "title": "Calculadora de Aposentadoria",
+        "href": "calculadora-aposentadoria",
+        "description": "Simule quando você pode se aposentar e o valor estimado do benefício do INSS. Baseado na Reforma da Previdência de 2019."
+      },
+      {
+        "title": "Calculadora de Investimentos",
+        "href": "calculadora-investimentos",
+        "description": "Simule seus investimentos com juros compostos e aportes mensais. Veja quanto seu dinheiro pode render ao longo do tempo."
+      },
+      {
+        "title": "Calculadora de Inflação",
+        "href": "calculadora-inflacao",
+        "description": "Calcule o impacto da inflação no poder de compra do seu dinheiro. Veja quanto você precisará no futuro para manter o mesmo padrão."
+      },
+      {
+        "title": "Calculadora de Imposto de Renda",
+        "href": "calculadora-imposto-renda",
+        "description": "Calcule seu Imposto de Renda (IRPF) mensal com a tabela 2024. Veja se terá restituição ou imposto a pagar."
+      },
+      {
+        "title": "Calculadora de Margem de Lucro",
+        "href": "calculadora-margem-lucro",
+        "description": "Calcule margem de lucro, markup e rentabilidade dos seus produtos. Ferramenta essencial para precificação."
+      },
+      {
+        "title": "Calculadora de ROI",
+        "href": "calculadora-roi",
+        "description": "Calcule o Retorno sobre Investimento (ROI) dos seus projetos. Análise completa de rentabilidade."
+      },
+      {
+        "title": "Calculadora de Água",
+        "href": "calculadora-agua",
+        "description": "Calcule quanto de água você deve beber por dia baseado no seu peso e atividade física."
+      },
+      {
+        "title": "Calculadora de TMB",
+        "href": "calculadora-tmb",
+        "description": "Calcule sua Taxa Metabólica Basal (TMB) e Gasto Energético Total (GET)."
+      },
+      {
+        "title": "Calculadora de Ovulação",
+        "href": "calculadora-ovulacao",
+        "description": "Calcule seu período fértil e data de ovulação para ajudar a engravidar."
+      },
+      {
+        "title": "Calculadora de Gravidez",
+        "href": "calculadora-gravidez",
+        "description": "Calcule a data provável do parto (DPP) e semanas de gestação."
+      },
+      {
+        "title": "Calculadora de Peso Ideal",
+        "href": "calculadora-peso-ideal",
+        "description": "Calcule seu peso ideal com base em 4 fórmulas científicas (Devine, Robinson, Miller, Hamwi)."
+      },
+      {
+        "title": "Calculadora de Macros",
+        "href": "calculadora-macros",
+        "description": "Calcule seus macronutrientes diários (proteínas, carboidratos e gorduras) baseado em seus objetivos."
+      },
+      {
+        "title": "Calculadora de Viagem",
+        "href": "calculadora-viagem",
+        "description": "Calcule o custo total de sua viagem de carro, incluindo combustível e divisão entre passageiros."
+      },
+      {
+        "title": "Calculadora de Pizza",
+        "href": "calculadora-pizza",
+        "description": "Descubra quantas pizzas você precisa pedir para sua festa ou evento."
+      },
+      {
+        "title": "Calculadora de Tinta",
+        "href": "calculadora-tinta",
+        "description": "Calcule a quantidade de tinta necessária para pintar suas paredes."
+      },
+      {
+        "title": "Calculadora de Piso",
+        "href": "calculadora-piso",
+        "description": "Calcule a quantidade de piso/azulejo necessária para revestir um ambiente."
+      },
+      {
+        "title": "Calculadora de Concreto",
+        "href": "calculadora-concreto",
+        "description": "Calcule a quantidade de cimento, areia, brita e água necessários para sua obra."
+      },
+      {
+        "title": "Calculadora de Energia Elétrica",
+        "href": "calculadora-energia",
+        "description": "Calcule o consumo de energia em kWh e o custo dos seus aparelhos elétricos."
+      },
+      {
+        "title": "Calculadora de Internet",
+        "href": "calculadora-internet",
+        "description": "Descubra a velocidade de internet ideal para suas necessidades em Mbps."
+      },
+      {
+        "title": "Calculadora de Parcelamento",
+        "href": "calculadora-parcelamento",
+        "description": "Simule parcelamentos com juros e veja o custo total. Ferramenta para cartão de crédito e financiamentos."
+      },
+      {
+        "title": "Calculadora de Juros do Cartão de Crédito",
+        "href": "calculadora-juros-cartao",
+        "description": "Simule os juros do rotativo ou do atraso da fatura do cartão de crédito e veja o total a pagar."
+      },
+      {
+        "title": "Calculadora de Comissão de Vendas",
+        "href": "calculadora-comissao-vendas",
+        "description": "Calcule a comissão de uma ou várias vendas, some o total do mês e inclua bônus por meta batida."
+      },
+      {
+        "title": "Calculadora de Cheque Especial",
+        "href": "calculadora-cheque-especial",
+        "description": "Simule os juros do cheque especial de acordo com o valor utilizado, a taxa mensal e os dias de uso."
+      }
+    ]
+  },
+  {
+    "title": "Formatadores",
+    "items": [
+      {
+        "title": "Formatador de JSON",
+        "href": "formatador-json",
+        "description": "Formate, minifique e valide arquivos JSON online."
+      },
+      {
+        "title": "Formatador SQL",
+        "href": "formatador-sql",
+        "description": "Organize, indente e embeleze seu código SQL (queries) instantaneamente."
+      },
+      {
+        "title": "Minificador de CSS",
+        "href": "minificador-css",
+        "description": "Reduza o tamanho do seu código CSS removendo espaços, comentários e quebras de linha."
+      },
+      {
+        "title": "Formatador HTML",
+        "href": "formatador-html",
+        "description": "Formate e indente seu código HTML para facilitar a leitura e manutenção."
+      },
+      {
+        "title": "Formatador de Markdown",
+        "href": "formatador-markdown",
+        "description": "Escreva ou cole Markdown e veja a pré-visualização em HTML instantaneamente."
+      }
+    ]
+  },
+  {
+    "title": "Ferramentas PDF",
+    "items": [
+      {
+        "title": "Juntar PDF",
+        "href": "pdf/juntar-pdf",
+        "description": "Combine múltiplos arquivos PDF em um único documento de forma rápida e segura."
+      },
+      {
+        "title": "PDF para Word",
+        "href": "pdf/pdf-para-word",
+        "description": "Converta arquivos PDF para documentos Word editáveis (DOCX) mantendo a formatação."
+      },
+      {
+        "title": "JPG para PDF",
+        "href": "pdf/jpg-para-pdf",
+        "description": "Converta imagens JPG, PNG e WebP em um único PDF. Junte várias imagens, escolha orientação e margem."
+      },
+      {
+        "title": "PDF para JPG",
+        "href": "pdf/pdf-para-jpg",
+        "description": "Converta cada página de um PDF em imagem JPG. Escolha a qualidade e baixe individualmente ou todas."
+      },
+      {
+        "title": "Comprimir PDF",
+        "href": "pdf/comprimir-pdf",
+        "description": "Reduza o tamanho de arquivos PDF direto no navegador, sem enviar a nenhum servidor."
+      },
+      {
+        "title": "Dividir PDF",
+        "href": "pdf/dividir-pdf",
+        "description": "Separe um PDF em vários arquivos por página ou por intervalos personalizados."
+      },
+      {
+        "title": "Word para PDF",
+        "href": "pdf/word-para-pdf",
+        "description": "Converta documentos Word (.docx) em PDF direto no navegador, mantendo a formatação básica."
+      },
+      {
+        "title": "Proteger PDF com Senha",
+        "href": "pdf/proteger-pdf",
+        "description": "Adicione uma senha de abertura ao seu PDF direto no navegador, sem enviar a nenhum servidor."
+      },
+      {
+        "title": "Remover Senha de PDF",
+        "href": "pdf/remover-senha-pdf",
+        "description": "Remova a senha de um PDF protegido direto no navegador, informando a senha atual."
+      },
+      {
+        "title": "Numerar Páginas de PDF",
+        "href": "pdf/numerar-paginas-pdf",
+        "description": "Adicione números de página ao seu PDF, com posição e número inicial personalizados."
+      }
+    ]
+  },
+  {
+    "title": "Utilidades",
+    "items": [
+      {
+        "title": "Descobrir Meu IP",
+        "href": "descobrir-meu-ip",
+        "description": "Descubra seu endereço IP público, localização, provedor de internet e informações completas do dispositivo."
+      },
+      {
+        "title": "Cronômetro Online",
+        "href": "cronometro-online",
+        "description": "Cronômetro preciso com registro de voltas para treinos, estudos e atividades. Medição em centésimos de segundo."
+      },
+      {
+        "title": "Temporizador Online",
+        "href": "temporizador-online",
+        "description": "Timer regressivo gratuito com alarme sonoro e notificações. Perfeito para Pomodoro, exercícios, cozinha e estudos."
+      },
+      {
+        "title": "Comprimir Imagem",
+        "href": "comprimir-imagem",
+        "description": "Reduza o tamanho de imagens JPG e PNG direto no navegador, sem upload e sem perder qualidade visível."
+      },
+      {
+        "title": "Redimensionar Imagem",
+        "href": "redimensionar-imagem",
+        "description": "Altere a largura e a altura de imagens mantendo a proporção, direto no navegador e sem upload."
+      },
+      {
+        "title": "Conversor de Imagem",
+        "href": "conversor-imagem",
+        "description": "Converta imagens entre PNG, JPG e WebP direto no navegador, sem upload e sem perder qualidade."
+      },
+      {
+        "title": "Foto 3x4 Online",
+        "href": "foto-3x4",
+        "description": "Crie sua foto 3x4 para documentos e gere uma folha 10x15 com 8 cópias pronta para imprimir."
+      },
+      {
+        "title": "Roleta de Sorteio",
+        "href": "roleta-decisao",
+        "description": "Sorteie nomes, tarefas ou decisões com uma roleta giratória. Liste os itens e deixe o acaso escolher."
+      },
+      {
+        "title": "Cara ou Coroa Online",
+        "href": "cara-ou-coroa",
+        "description": "Jogue uma moeda virtual animada e decida qualquer coisa no acaso, com placar e histórico de jogadas."
+      },
+      {
+        "title": "Rolar Dados Online",
+        "href": "dado-online",
+        "description": "Role dados virtuais de 4 a 20 lados para RPG e jogos de tabuleiro, com animação e histórico de rolagens."
+      },
+      {
+        "title": "Teste de Cliques (CPS)",
+        "href": "contador-cliques",
+        "description": "Descubra quantos cliques por segundo (CPS) você consegue fazer e salve seu recorde pessoal."
+      }
+    ]
+  },
+  {
+    "title": "Planilhas",
+    "items": [
+      {
+        "title": "Planilha de Gastos Pessoais",
+        "href": "planilha-gastos-pessoais-excel-gratis",
+        "description": "Baixe grátis nossa planilha de gastos pessoais em Excel. Controle suas finanças de forma simples e organize seu orçamento familiar."
+      },
+      {
+        "title": "Planilha de Controle Financeiro",
+        "href": "planilha-controle-financeiro-excel-gratis",
+        "description": "Baixe grátis nossa planilha de controle financeiro completa. Gerencie receitas, despesas e investimentos em uma única planilha."
+      },
+      {
+        "title": "Planilha de Orçamento Mensal",
+        "href": "planilha-orcamento-mensal-excel-gratis",
+        "description": "Baixe grátis a planilha de orçamento mensal em Excel e organize seus gastos e receitas de forma simples, sem cadastro."
+      },
+      {
+        "title": "Planilha de Controle de Aluguel",
+        "href": "planilha-controle-aluguel-excel-gratis",
+        "description": "Baixe grátis nossa planilha de controle de aluguel em Excel. Organize pagamentos, vencimentos e histórico de aluguéis de forma simples."
+      },
+      {
+        "title": "Planilha de Controle de Dívidas",
+        "href": "planilha-controle-dividas-excel-gratis",
+        "description": "Baixe grátis nossa planilha de controle de dívidas em Excel. Liste suas dívidas, acompanhe o saldo devedor e organize o plano de quitação."
+      },
+      {
+        "title": "Planilha de Metas Financeiras",
+        "href": "planilha-metas-financeiras-excel-gratis",
+        "description": "Baixe grátis nossa planilha de metas financeiras em Excel. Defina seus objetivos e descubra quanto guardar por mês para alcançá-los."
+      },
+      {
+        "title": "Planilha de Controle de Investimentos",
+        "href": "planilha-controle-investimentos-excel-gratis",
+        "description": "Baixe grátis nossa planilha de controle de investimentos em Excel. Acompanhe sua carteira e a rentabilidade de cada investimento."
+      }
+    ]
+  }
+]

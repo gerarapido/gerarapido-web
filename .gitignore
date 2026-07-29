@@ -1,0 +1,134 @@
+# dependencias
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+jspm_packages/
+bower_components/
+web_modules/
+
+# build / output
+.next/
+out/
+build/
+dist/
+.turbo/
+.swc/
+.vercel/
+.netlify/
+.output/
+.vite/
+.rollup.cache/
+.parcel-cache/
+.cache/
+storybook-static/
+
+# typescript
+*.tsbuildinfo
+
+# testes e cobertura
+coverage/
+.nyc_output/
+lib-cov/
+*.lcov
+test-results/
+playwright-report/
+blob-report/
+.playwright/
+vitest.config.ts.timestamp-*
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-debug.log*
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.keystore
+secrets.json
+credentials.json
+.npmrc
+.netrc
+
+# caches de ferramentas
+.eslintcache
+.stylelintcache
+.prettiercache
+.node_repl_history
+.npm/
+.yarn-integrity
+*.tgz
+
+# editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+*.ipr
+*.iws
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.history/
+.fleet/
+
+# sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon?
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# arquivos temporarios e de trabalho
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+*~
+*.pid
+*.seed
+*.pid.lock
+
+# uploads gerados em runtime
+uploads/
+public/uploads/
+
+# ferramentas de agente/IA locais
+.claude/
+.cursor/
+.aider*
+.continue/

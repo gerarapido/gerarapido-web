@@ -1,0 +1,83 @@
+{
+  "name": "gerarapido-web",
+  "version": "2.0.0",
+  "description": "Gera Rápido reconstruído em Next.js, React, TypeScript, Tailwind CSS e Motion.",
+  "private": true,
+  "license": "UNLICENSED",
+  "author": {
+    "name": "Lucas Lima",
+    "url": "https://lucas-lima.xyz"
+  },
+  "contributors": [
+    {
+      "name": "Lucas Lima (opZywl)",
+      "url": "https://github.com/opZywl"
+    }
+  ],
+  "homepage": "https://gerarapido.com.br",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gerarapido/gerarapido-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gerarapido/gerarapido-web/issues"
+  },
+  "keywords": [
+    "gerarapido",
+    "ferramentas-online",
+    "geradores",
+    "validadores",
+    "calculadoras",
+    "conversores",
+    "nextjs",
+    "typescript",
+    "opZywl"
+  ],
+  "packageManager": "npm@11.12.1",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "audit:modules": "node scripts/audit-modules.mjs",
+    "audit:modules:strict": "node scripts/audit-modules.mjs --strict",
+    "check": "npm run typecheck && npm run lint && npm test && npm run format:check && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "1.27.0",
+    "motion": "12.43.0",
+    "next": "16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "yaml": "^2.9.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "26.1.2",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "autoprefixer": "10.4.21",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.2.12",
+    "jsdom": "^30.0.0",
+    "postcss": "8.5.24",
+    "prettier": "3.9.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "6.0.3",
+    "vitest": "^4.1.10"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "overrides": {
+    "brace-expansion": "5.0.8",
+    "minimatch": "10.2.6",
+    "postcss": "8.5.24",
+    "sharp": "0.35.3"
+  }
+}
