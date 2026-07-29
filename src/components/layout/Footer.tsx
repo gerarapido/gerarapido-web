@@ -2,7 +2,7 @@ import { AtSign, Code2, Globe, Mail, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { Brand } from "@/components/layout/Brand";
 import { categories } from "@/content/catalog";
-import { AUTHOR, AUTHOR_CREDIT, COPYRIGHT } from "@/lib/author";
+import { AUTHOR, AUTHOR_CREDIT, COPYRIGHT, LICENSE_LABEL } from "@/lib/author";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { formatPath } from "@/lib/utils";
 
@@ -120,6 +120,9 @@ export function Footer() {
             </a>
           </p>
           <div className="flex gap-5">
+            <a href={AUTHOR.license} target="_blank" rel="noreferrer" className="hover:text-blue-600">
+              {LICENSE_LABEL}
+            </a>
             <Link href="/privacidade" className="hover:text-blue-600">
               Política de Privacidade
             </Link>

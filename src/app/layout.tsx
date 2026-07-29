@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { Providers } from "@/components/providers";
-import { AUTHOR, AUTHOR_FULL } from "@/lib/author";
+import { AUTHOR, AUTHOR_FULL, RIGHTS_NOTICE } from "@/lib/author";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -17,6 +17,12 @@ export const metadata: Metadata = {
   creator: AUTHOR_FULL,
   publisher: AUTHOR_FULL,
   icons: { icon: "/favicon.ico" },
+  other: {
+    copyright: RIGHTS_NOTICE,
+    author: AUTHOR_FULL,
+    "rights-holder": AUTHOR_FULL,
+    license: AUTHOR.license
+  },
   openGraph: {
     type: "website",
     locale: "pt_BR",

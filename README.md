@@ -1,10 +1,28 @@
 # Gera Rápido
 
+![Licença](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-red)
+![Direitos](https://img.shields.io/badge/todos%20os%20direitos-reservados-critical)
+![Autor](<https://img.shields.io/badge/autor-Lucas%20Lima%20(opZywl)-blue>)
+
 > Mais de 200 ferramentas online gratuitas para gerar, validar, calcular, converter e formatar dados — rápidas, seguras e sem cadastro.
 
 Reconstruído em **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS** e **Motion**.
 
 Criado e mantido por **[Lucas Lima (opZywl)](https://lucas-lima.xyz)**.
+
+> ## ⚠️ Código proprietário — não é open source
+>
+> **© 2026 Lucas Lima (opZywl). Todos os direitos reservados.**
+>
+> Este repositório é público **apenas para consulta, transparência e portfólio**. Estar visível no GitHub
+> **não concede licença de uso**. Você **não pode** copiar, reutilizar, modificar, redistribuir, revender,
+> republicar sob outra marca, treinar IA com este código, nem remover os créditos de autoria — nem em parte,
+> nem trechos isolados.
+>
+> Termos completos em **[LICENSE](LICENSE)**. Violações estão sujeitas a responsabilização civil e criminal
+> (Lei nº 9.610/1998, Lei nº 9.609/1998 e art. 184 do Código Penal) e a pedidos de remoção (DMCA takedown).
+>
+> Quer usar algo daqui? Fale comigo em **[lucas-lima.xyz](https://lucas-lima.xyz)** — autorização por escrito.
 
 ---
 
@@ -123,8 +141,37 @@ public/              assets estáticos
 
 ---
 
-## Licença
+## Licença e uso
 
-Projeto proprietário — `UNLICENSED`. Consulte [LICENSE](LICENSE).
+Software **proprietário** (`UNLICENSED`). Termos completos e vinculantes em **[LICENSE](LICENSE)**.
+Aviso de autoria em [NOTICE](NOTICE).
+
+### ❌ Você NÃO pode
+
+- Copiar, baixar para reuso, espelhar, hospedar ou redistribuir o código — nem inteiro, nem em trechos
+- Modificar, adaptar ou criar obras derivadas
+- Usar qualquer parte (componentes, algoritmos, textos, layout) em projetos seus ou de terceiros
+- Vender, licenciar, sublicenciar ou explorar comercialmente
+- Republicar sob outro nome, marca ou domínio
+- Remover, ocultar ou alterar os créditos de **Lucas Lima (opZywl)**
+- Treinar modelos de IA ou montar datasets com este código
+- Apresentar este trabalho como sendo de sua autoria
+
+### ✅ Você pode
+
+- Ler e estudar o código aqui no repositório
+- Citar o projeto **com atribuição** a Lucas Lima (opZywl) e link para [lucas-lima.xyz](https://lucas-lima.xyz)
+- Usar a aplicação publicada como usuário final
+
+### Violação
+
+Sujeita a responsabilização civil (perdas e danos, lucros cessantes, danos morais) e criminal (art. 184 do
+Código Penal), além de remoção compulsória via **DMCA takedown** junto ao GitHub, hospedagens, registradores
+de domínio e mecanismos de busca. Os créditos de autoria são direito moral **inalienável e irrenunciável**
+(art. 24 da Lei nº 9.610/1998).
+
+**Precisa de autorização?** [lucas-lima.xyz](https://lucas-lima.xyz) · [@opZywl](https://github.com/opZywl)
+
+---
 
 © 2026 **Lucas Lima (opZywl)** · [lucas-lima.xyz](https://lucas-lima.xyz). Todos os direitos reservados.

@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "valor-por-extenso";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 
 const examples = ["R$ 123,45", "R$ 1.000,00", "R$ 1,99", "R$ 1.500.000,00"];
 

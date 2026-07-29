@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-temperatura";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 
 const units: Array<{ id: TemperatureUnit; label: string; symbol: string }> = [
   { id: "celsius", label: "Celsius", symbol: "°C" },

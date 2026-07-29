@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "numero-por-extenso";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 
 const examples = ["1.234", "100", "1.000.000", "42", "999.999.999"];
 

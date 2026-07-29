@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-binario-decimal-hexadecimal";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 
 const bases = [
   { value: "2", label: "Binário" },

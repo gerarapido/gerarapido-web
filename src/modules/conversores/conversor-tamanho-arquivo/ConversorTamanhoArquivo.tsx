@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-tamanho-arquivo";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 type FileUnit = keyof typeof fileSizeUnits;
 
 export default function ConversorTamanhoArquivo({ tool }: ToolModuleProps) {

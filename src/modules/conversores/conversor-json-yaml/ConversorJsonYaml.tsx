@@ -7,7 +7,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-json-yaml";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 type Mode = "json-yaml" | "yaml-json";
 
 const jsonExample = '{\n  "nome": "Maria",\n  "idade": 30,\n  "ativo": true\n}';

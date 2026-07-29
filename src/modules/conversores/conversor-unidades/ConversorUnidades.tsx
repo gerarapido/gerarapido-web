@@ -21,7 +21,7 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-unidades";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 type Category = UnitCategory | "Temperatura";
 const categories: Array<{ value: Category; label: string }> = [
   "Comprimento",

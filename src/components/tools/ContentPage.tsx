@@ -1,7 +1,7 @@
 import { BookOpen, CheckCircle2, ShieldCheck, Zap } from "lucide-react";
 import Link from "next/link";
 import { popularTools } from "@/content/catalog";
-import { AUTHOR, AUTHOR_FULL } from "@/lib/author";
+import { AUTHOR, AUTHOR_FULL, RIGHTS_NOTICE } from "@/lib/author";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { formatPath } from "@/lib/utils";
 
@@ -101,6 +101,17 @@ export function ContentPage({ slug, guideTitle }: { slug: string; guideTitle?: s
               Código-fonte
             </a>
           </div>
+          <p className="mt-5 border-t border-border pt-4 text-sm text-muted-foreground">
+            {RIGHTS_NOTICE}{" "}
+            <a
+              href={AUTHOR.license}
+              target="_blank"
+              rel="noreferrer"
+              className="font-medium text-blue-600 transition hover:text-blue-700"
+            >
+              Ver licença
+            </a>
+          </p>
         </section>
       </article>
     </main>

@@ -1,0 +1,25 @@
+/* AUTOR */
+
+    Nome: Lucas Lima
+    Handle: opZywl
+    Site: https://lucas-lima.xyz
+    GitHub: https://github.com/opZywl
+    Local: Brasil
+
+/* SITE */
+
+    Nome: Gera Rápido
+    Descricao: Mais de 200 ferramentas online gratuitas
+    Organizacao: https://github.com/gerarapido
+    Codigo-fonte: https://github.com/gerarapido/gerarapido-web
+    Idioma: Português (Brasil)
+
+/* TECNOLOGIA */
+
+    Next.js, React, TypeScript, Tailwind CSS, Motion
+
+/* DIREITOS */
+
+    Copyright (c) 2026 Lucas Lima (opZywl)
+    Todos os direitos reservados. Software proprietario.
+    Consulte o arquivo LICENSE no repositorio.

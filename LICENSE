@@ -1,22 +1,176 @@
-Copyright (c) 2026 Lucas Lima (opZywl) — https://lucas-lima.xyz
+LICENÇA PROPRIETÁRIA — TODOS OS DIREITOS RESERVADOS
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Todos os direitos reservados / All rights reserved.
+Gera Rápido
+Copyright (c) 2026 Lucas Lima ("opZywl")
+https://lucas-lima.xyz | https://github.com/opZywl
 
-Este software e seu código-fonte são propriedade exclusiva de Lucas Lima (opZywl).
-O código é disponibilizado publicamente apenas para fins de consulta e transparência.
+================================================================================
+PORTUGUÊS (BRASIL) — VERSÃO OFICIAL
+================================================================================
 
-É vedado, sem autorização prévia e por escrito do autor:
+1. TITULARIDADE
 
-  1. copiar, reproduzir ou redistribuir o código, no todo ou em parte;
-  2. modificar, adaptar ou criar obras derivadas;
-  3. utilizar o código, ou qualquer parte dele, em projetos próprios ou de terceiros,
-     comerciais ou não;
-  4. remover, ocultar ou alterar os créditos de autoria presentes no projeto.
+Este software, seu código-fonte, sua arquitetura, sua identidade visual, seus
+textos, o catálogo de ferramentas e todos os demais materiais contidos neste
+repositório (em conjunto, a "Obra") são de titularidade exclusiva e integral de
+LUCAS LIMA (opZywl), autor e único detentor dos direitos patrimoniais e morais
+sobre a Obra.
 
-O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER NATUREZA, EXPRESSA OU
-IMPLÍCITA, INCLUINDO MAS NÃO SE LIMITANDO ÀS GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO
+A Obra é protegida pela Lei nº 9.610/1998 (Lei de Direitos Autorais), pela Lei
+nº 9.609/1998 (Lei de Proteção da Propriedade Intelectual de Programa de
+Computador) e pela Convenção de Berna, aplicável nos países signatários.
+
+2. NENHUMA LICENÇA É CONCEDIDA
+
+O código estar publicamente visível no GitHub NÃO constitui licença, permissão,
+autorização, renúncia de direitos ou colocação em domínio público. A Obra é
+disponibilizada publicamente EXCLUSIVAMENTE para fins de consulta, avaliação
+técnica, transparência e demonstração de portfólio do autor.
+
+Nenhum direito de uso é concedido, seja expressa ou implicitamente, por
+preclusão ou de qualquer outra forma.
+
+3. CONDUTAS EXPRESSAMENTE PROIBIDAS
+
+É TERMINANTEMENTE PROIBIDO, sem autorização prévia, expressa e por escrito do
+autor:
+
+   a) copiar, reproduzir, baixar para reuso, republicar, espelhar, hospedar ou
+      redistribuir a Obra, no todo ou em parte, por qualquer meio;
+
+   b) modificar, adaptar, traduzir, refatorar, descompilar ou criar obras
+      derivadas a partir da Obra ou de qualquer trecho dela;
+
+   c) utilizar a Obra, ou qualquer parte dela — inclusive trechos isolados de
+      código, componentes, algoritmos, estruturas de dados, textos ou layout —
+      em projetos próprios ou de terceiros, comerciais ou não;
+
+   d) comercializar, licenciar, sublicenciar, alugar, vender, ceder ou explorar
+      economicamente a Obra sob qualquer forma;
+
+   e) republicar a Obra, integral ou parcialmente, sob outro nome, outra marca,
+      outro domínio ou outra autoria ("rebranding");
+
+   f) remover, ocultar, alterar, substituir ou descaracterizar quaisquer avisos
+      de copyright, créditos de autoria, marcas, assinaturas ou referências a
+      Lucas Lima (opZywl) presentes no código, na interface, nos metadados ou
+      na documentação;
+
+   g) treinar, ajustar ou alimentar modelos de inteligência artificial,
+      conjuntos de dados ou sistemas automatizados com a Obra;
+
+   h) apresentar a Obra, ou qualquer parte dela, como sendo de autoria própria.
+
+4. USOS PERMITIDOS
+
+É permitido, independentemente de autorização:
+
+   a) visualizar e ler o código-fonte diretamente neste repositório;
+   b) citar o projeto com atribuição clara a Lucas Lima (opZywl) e link para
+      https://lucas-lima.xyz;
+   c) utilizar a aplicação publicada como usuário final, no site oficial, nos
+      termos de uso lá vigentes.
+
+O uso do fork nativo do GitHub, quando disponível, é tolerado apenas para
+leitura e referência técnica, permanecendo integralmente vedadas todas as
+condutas descritas na Cláusula 3.
+
+5. CRÉDITOS DE AUTORIA
+
+Os créditos a Lucas Lima (opZywl) são parte inseparável da Obra. Sua remoção,
+supressão ou alteração caracteriza violação de direito moral de autor, nos
+termos do art. 24 da Lei nº 9.610/1998, direito que é inalienável e
+irrenunciável.
+
+6. VIOLAÇÃO E MEDIDAS CABÍVEIS
+
+O descumprimento desta licença sujeita o infrator às sanções civis e penais
+aplicáveis, incluindo, sem limitação:
+
+   a) violação de direito autoral, nos termos do art. 184 do Código Penal;
+   b) responsabilização civil por perdas e danos, lucros cessantes e danos
+      morais;
+   c) remoção compulsória do conteúdo infrator, inclusive por meio de
+      notificações de retirada (DMCA takedown) junto ao GitHub, provedores de
+      hospedagem, registradores de domínio e mecanismos de busca.
+
+O autor reserva-se o direito de adotar todas as medidas judiciais e
+extrajudiciais cabíveis, em qualquer jurisdição.
+
+7. AUSÊNCIA DE GARANTIA
+
+A OBRA É FORNECIDA "COMO ESTÁ", SEM GARANTIA DE QUALQUER NATUREZA, EXPRESSA OU
+IMPLÍCITA, INCLUINDO, SEM LIMITAÇÃO, AS GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO
 A UM PROPÓSITO ESPECÍFICO E NÃO VIOLAÇÃO. EM NENHUMA HIPÓTESE O AUTOR SERÁ
-RESPONSÁVEL POR QUALQUER REIVINDICAÇÃO, DANO OU OUTRA RESPONSABILIDADE DECORRENTE DO
-SOFTWARE OU DE SEU USO.
+RESPONSÁVEL POR QUALQUER REIVINDICAÇÃO, DANO OU OUTRA RESPONSABILIDADE,
+CONTRATUAL OU EXTRACONTRATUAL, DECORRENTE DA OBRA OU DE SEU USO.
 
-Contato: https://lucas-lima.xyz | https://github.com/opZywl
+8. AUTORIZAÇÕES E CONTATO
+
+Pedidos de licenciamento, parceria ou uso autorizado devem ser dirigidos ao
+autor:
+
+   Lucas Lima (opZywl)
+   https://lucas-lima.xyz
+   https://github.com/opZywl
+
+9. FORO
+
+Fica eleito o foro da comarca de domicílio do autor, no Brasil, para dirimir
+quaisquer controvérsias decorrentes desta licença, com renúncia a qualquer
+outro, por mais privilegiado que seja.
+
+================================================================================
+ENGLISH — INFORMATIVE TRANSLATION
+================================================================================
+
+In case of divergence between versions, the Portuguese text above prevails.
+
+This software and its entire source code are the exclusive property of LUCAS
+LIMA ("opZywl"). All rights reserved.
+
+Public visibility of this source code on GitHub does NOT grant any license,
+permission, or waiver of rights, and does NOT place the work in the public
+domain. The code is published solely for consultation, technical evaluation,
+transparency, and the author's portfolio.
+
+Without the author's prior, express, written permission, you MAY NOT:
+
+   - copy, reproduce, republish, mirror, host, or redistribute this work, in
+     whole or in part;
+   - modify, adapt, translate, or create derivative works;
+   - use this work, or any portion of it — including isolated code snippets,
+     components, algorithms, texts, or layout — in your own or third-party
+     projects, commercial or otherwise;
+   - sell, license, sublicense, rent, assign, or otherwise commercially exploit
+     this work;
+   - republish this work under a different name, brand, domain, or authorship;
+   - remove, hide, alter, or obscure any copyright notice, authorship credit,
+     or reference to Lucas Lima (opZywl);
+   - use this work to train or fine-tune artificial intelligence models or
+     datasets;
+   - present this work, or any part of it, as your own.
+
+You MAY view and read the source code in this repository, and cite the project
+with clear attribution to Lucas Lima (opZywl) and a link to
+https://lucas-lima.xyz.
+
+Authorship credits are an inseparable part of this work. Their removal
+constitutes a violation of the author's moral rights under Brazilian Law
+No. 9,610/1998, which are inalienable and non-waivable.
+
+Violations are subject to civil and criminal liability, and to takedown
+enforcement (including DMCA notices) with GitHub, hosting providers, domain
+registrars, and search engines.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE WORK OR ITS USE.
+
+Licensing requests: https://lucas-lima.xyz
+
+================================================================================
+© 2026 Lucas Lima (opZywl) — https://lucas-lima.xyz
+Todos os direitos reservados. All rights reserved.
+================================================================================

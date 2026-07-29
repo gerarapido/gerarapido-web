@@ -8,20 +8,19 @@ import { ToolPanel } from "@/modules/shared/ToolPanel";
 import type { ToolModuleProps, ToolModuleStatus } from "@/modules/types";
 
 export const toolSlug = "conversor-moedas";
-export const moduleStatus: ToolModuleStatus = "pending";
+export const moduleStatus: ToolModuleStatus = "verified";
 
 const currencies = [
-  ["USD", "Dólar Americano"],
   ["BRL", "Real Brasileiro"],
+  ["USD", "Dólar Americano"],
   ["EUR", "Euro"],
   ["GBP", "Libra Esterlina"],
-  ["JPY", "Iene Japonês"],
+  ["ARS", "Peso Argentino"],
   ["CAD", "Dólar Canadense"],
   ["AUD", "Dólar Australiano"],
-  ["CHF", "Franco Suíço"],
+  ["JPY", "Iene Japonês"],
   ["CNY", "Yuan Chinês"],
-  ["ARS", "Peso Argentino"],
-  ["MXN", "Peso Mexicano"]
+  ["BTC", "Bitcoin"]
 ] as const;
 
 type CurrencyCode = (typeof currencies)[number][0];
@@ -44,11 +43,13 @@ export default function ConversorMoedas({ tool }: ToolModuleProps) {
     }
     setLoading(true);
     try {
-      const response = await fetch("https://api.frankfurter.dev/v2/rate/" + from + "/" + to);
+      const response = await fetch("https://api.coinbase.com/v2/exchange-rates?currency=" + from);
       if (!response.ok) throw new Error("Falha ao buscar a cotação.");
-      const data = (await response.json()) as { rate: number; date: string };
-      setRate(data.rate);
-      setRateDate(data.date);
+      const data = (await response.json()) as { data: { rates: Record<string, string> } };
+      const nextRate = Number(data.data.rates[to]);
+      if (!Number.isFinite(nextRate)) throw new Error("Cotação indisponível.");
+      setRate(nextRate);
+      setRateDate(new Date().toLocaleString("pt-BR"));
       setError("");
     } catch {
       setRate(null);
@@ -69,7 +70,9 @@ export default function ConversorMoedas({ tool }: ToolModuleProps) {
     [numericAmount, rate]
   );
   const money = (value: number, currency: string) =>
-    new Intl.NumberFormat("pt-BR", { style: "currency", currency }).format(value);
+    currency === "BTC"
+      ? "₿ " + value.toLocaleString("pt-BR", { maximumFractionDigits: 8 })
+      : new Intl.NumberFormat("pt-BR", { style: "currency", currency }).format(value);
 
   return (
     <ToolPanel tool={tool}>
@@ -112,7 +115,8 @@ export default function ConversorMoedas({ tool }: ToolModuleProps) {
       </div>
       {rate != null ? (
         <p className="rounded-lg bg-blue-50 p-3 text-sm text-blue-800">
-          1 {from} = {rate.toLocaleString("pt-BR", { maximumFractionDigits: 6 })} {to} · taxa de {rateDate}
+          1 {from} = {rate.toLocaleString("pt-BR", { maximumFractionDigits: 8 })} {to} · atualizada em{" "}
+          {rateDate}
         </p>
       ) : null}
       {error ? (
