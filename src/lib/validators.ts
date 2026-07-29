@@ -207,10 +207,7 @@ export function parseDateValue(value: string, format: DateFormat = "auto") {
       (match) => [Number(match[3]), Number(match[2]), Number(match[1])]
     ]
   ];
-  const candidates =
-    format === "auto"
-      ? parsers.filter(([id]) => id !== "mm/dd/yyyy")
-      : parsers.filter(([id]) => id === format);
+  const candidates = format === "auto" ? parsers : parsers.filter(([id]) => id === format);
   for (const [detectedFormat, pattern, parts] of candidates) {
     const match = input.match(pattern);
     if (!match) continue;
@@ -358,16 +355,17 @@ export function validateCns(value: string) {
   return sum % 11 === 0;
 }
 
-export type BankCode = "001" | "033" | "077" | "104" | "237" | "260" | "341";
+export type BankCode = "001" | "033" | "104" | "237" | "341" | "389" | "422" | "745";
 
 export const banks: Array<{ code: BankCode; label: string }> = [
-  { code: "001", label: "Banco do Brasil (001)" },
-  { code: "033", label: "Santander (033)" },
-  { code: "077", label: "Inter (077)" },
-  { code: "104", label: "Caixa Econômica Federal (104)" },
-  { code: "237", label: "Bradesco (237)" },
-  { code: "260", label: "Nubank (260)" },
-  { code: "341", label: "Itaú (341)" }
+  { code: "001", label: "001 - Banco do Brasil" },
+  { code: "033", label: "033 - Santander" },
+  { code: "104", label: "104 - Caixa Econômica" },
+  { code: "237", label: "237 - Bradesco" },
+  { code: "341", label: "341 - Itaú Unibanco" },
+  { code: "389", label: "389 - Banco Mercantil" },
+  { code: "422", label: "422 - Banco Safra" },
+  { code: "745", label: "745 - Banco Citibank" }
 ];
 
 export function validateBankAccount(bank: BankCode, agency: string, account: string, verifier = "") {

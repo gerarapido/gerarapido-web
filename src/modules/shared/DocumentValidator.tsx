@@ -13,6 +13,9 @@ type DocumentValidatorProps = {
   validate: (value: string) => boolean;
   individualTab: string;
   batchTab: string;
+  buttonLabel?: string;
+  batchLabel?: string;
+  inputType?: "text" | "email";
 };
 
 export function DocumentValidator({
@@ -21,7 +24,10 @@ export function DocumentValidator({
   placeholder,
   validate,
   individualTab,
-  batchTab
+  batchTab,
+  buttonLabel,
+  batchLabel,
+  inputType = "text"
 }: DocumentValidatorProps) {
   const [mode, setMode] = useState<"individual" | "batch">("individual");
   const [value, setValue] = useState("");
@@ -63,10 +69,10 @@ export function DocumentValidator({
       </div>
 
       <label className="block text-sm font-medium">
-        {mode === "individual" ? label : `${label}s, um por linha`}
+        {mode === "individual" ? label : (batchLabel ?? `${label}s, um por linha`)}
         {mode === "individual" ? (
           <input
-            type="text"
+            type={inputType}
             value={value}
             onChange={(event) => {
               setValue(event.target.value);
@@ -105,7 +111,7 @@ export function DocumentValidator({
       ) : null}
 
       <PrimaryButton disabled={!value.trim()} onClick={() => setSubmitted(true)}>
-        Validar {label}
+        {buttonLabel ?? `Validar ${label}`}
       </PrimaryButton>
     </ToolPanel>
   );
